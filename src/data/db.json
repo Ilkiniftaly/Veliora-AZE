@@ -1,0 +1,93 @@
+{
+  "categories": [
+    { "id": 1, "name": "komplekt" },
+    { "id": 2, "name": "uzuk" },
+    { "id": 3, "name": "sirqa" },
+    { "id": 4, "name": "klon" },
+    { "id": 5, "name": "boyunbagi" },
+    { "id": 6, "name": "qolbaq" }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Alhambra & VanCleef Set",
+      "price": "X",
+      "categoryId": 1,
+      "subcategory": "komplekt",
+      "image": "/Images/Alhambra-vancleef-set.avif"
+    },
+    {
+      "id": 2,
+      "name": "Alhambra & VanCleef Ring",
+      "price": "X",
+      "categoryId": 2,
+      "subcategory": "uzuk",
+      "image": "/Images/alhambra-vancleef-ring-14K.avif"
+    },
+    {
+      "id": 3,
+      "name": "Alhambra & VanCleef Ring",
+      "price": "X",
+      "categoryId": 2,
+      "subcategory": "uzuk",
+      "image": "/Images/alhambra-vancleef-ring-14K.avif"
+    },
+    {
+      "id": 4,
+      "name": "Alhambra & VanCleef Ring",
+      "price": "X",
+      "categoryId": 2,
+      "subcategory": "uzuk",
+      "image": "/Images/alhambra-vancleef-ring-14K.avif"
+    },
+    {
+      "id": 5,
+      "name": "Alhambra & VanCleef Ring",
+      "price": "X",
+      "categoryId": 2,
+      "subcategory": "uzuk",
+      "image": "/Images/alhambra-vancleef-ring-14K.avif"
+    },
+    {
+      "id": 6,
+      "name": "Alhambra & VanCleef Ring",
+      "price": "X",
+      "categoryId": 2,
+      "subcategory": "uzuk",
+      "image": "/Images/alhambra-vancleef-ring-14K.avif"
+    },
+
+    {
+      "id": 7,
+      "name": "Alhambra & VanCleef Earrings",
+      "price": "X",
+      "categoryId": 3,
+      "subcategory": "sirqa",
+      "image": "/Images/Alhambra-vancleef-earrings.avif"
+    },
+    {
+      "id": 9,
+      "name": "Alhambra & VanCleef Clone",
+      "price": "X",
+      "categoryId": 4,
+      "subcategory": "klon",
+      "image": "/Images/alhambra-vancleef-clone.avif"
+    },
+    {
+      "id": 10,
+      "name": "Alhambra & VanCleef Necklace",
+      "price": "X",
+      "categoryId": 5,
+      "subcategory": "boyunbagi",
+      "image": "/Images/Alhambra-vancleef-necklace.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Alhambra & VanCleef Bracelet",
+      "price": "X",
+      "categoryId": 6,
+      "subcategory": "qolbaq",
+      "image": "/Images/Alhambra-vancleef-bracelet.webp"
+    }
+  ]
+}

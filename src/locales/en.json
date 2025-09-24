@@ -1,0 +1,90 @@
+{
+  "navbar": {
+    "categories": "Categories",
+    "about": "About",
+    "contact": "Contact",
+    "search": "Search..."
+  },
+  "catalog": {
+    "complete-set": "Complete set",
+    "ring": "Ring",
+    "earring": "Earring",
+    "clone": "Clone",
+    "necklace": "Necklace",
+    "bracelet": "Bracelet"
+  },
+  "hero": {
+    "welcome": "Welcome to Veliora",
+    "description": "Get the best products from us",
+    "collection": "View Collection"
+  },
+  "footer": {
+    "veliora": "Experience the true quality of gold! Step into the world of luxury and prestige gold with us.",
+    "contact": "Contact",
+    "footer-email": "Email",
+    "footer-phone": "Phone",
+    "footer-address": "Address: Azerbaijan, Baku, Lachin Shopping Center",
+    "rights": "All rights reserved.",
+    "sosial-media": "Sosial Media"
+  },
+
+  "categoryPage": {
+    "title": "Categories",
+    "categories": {
+      "komplekt": "Set",
+      "uzuk": "Ring",
+      "sirqa": "Earring",
+      "klon": "Pendant",
+      "boyunbagi": "Necklace",
+      "qolbaq": "Bracelet"
+    }
+  },
+  "aboutPage": {
+    "title-one": "About Us",
+    "content-one": "Veliora AZE is one of Azerbaijan's most preferred and reliable gold trading brands. We aim to offer our customers high-quality, original, and trustworthy gold products.",
+    "title-two": "Our Mission",
+    "content-two": "Our goal is to meet our customers' needs by offering the best gold products, ensuring their desires are fulfilled with the highest quality. Customer satisfaction is our top priority.",
+    "title-three": "Why Veliora AZE?",
+    "content-three": {
+      "text-one": "- High quality gold products",
+      "text-two": "- Original and reliable gold",
+      "text-three": "- Service focused on customer satisfaction",
+      "text-four": "- The latest gold products and products that align with current trends."
+    }
+  },
+  "contactPage": {
+    "title": "Contact Us",
+    "subtitle": "Contact us",
+    "description": "For any questions or suggestions, you can reach out to us through the form below.",
+    "phone": "Phone",
+    "address": "address",
+    "address-description": "Baku, Azerbaijan, Lachin Trade Center",
+    "form-title": "Send Us a Message",
+    "form-name": "Your Name",
+    "form-name-placeholder": "Enter Your Name",
+    "form-contact-method": "Select Your Preferred Contact Method",
+    "form-phone": "Phone Number",
+    "form-phone-placeholder": "Enter Your Phone Number",
+    "form-email": "Email",
+    "form-email-placeholder": "Enter Your Email Address",
+    "form-message": "Your Message",
+    "form-message-placeholder": "Write Your Message",
+    "form-send-button": "Send",
+    "error-name-message": "Your name cannot be empty!",
+    "error-name-message-two": "Your name must only contain letters!",
+    "error-phone-message": "The phone number cannot be empty!",
+    "error-phone-message-two": "Please enter a valid phone number!",
+    "error-email-message": "Email cannot be empty!",
+    "error-email-message-two": "Please enter a valid email address!",
+    "error-textera-message": "The message field cannot be empty!",
+    "error-textera-message-two": "Your message can be a maximum of 150 characters!"
+  },
+  "productListPage": {
+    "button": "Order",
+    "paragraf": "There are no products found in this category."
+  },
+  "productDetailsPage": {
+    "button": "Order",
+    "error": "Product not found"
+  }
+}

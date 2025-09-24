@@ -1,0 +1,88 @@
+{
+  "navbar": {
+    "categories": "Kateqoriyalar",
+    "about": "Haqqımızda",
+    "contact": "Əlaqə",
+    "search": "Axtar..."
+  },
+  "hero": {
+    "welcome": "Veliora-ya xoş gəlmisiniz",
+    "description": "Ən yaxşı məhsulları bizdən alın",
+    "collection": "Kolleksiyaya Bax"
+  },
+
+  "catalog": {
+    "complete-set": "Komplekt",
+    "ring": "Üzük",
+    "earring": "Sırqa",
+    "clone": "Klon",
+    "necklace": "Boyunbağı",
+    "bracelet": "Qolbaq"
+  },
+
+  "footer": {
+    "veliora": "Qızılın əsl keyfiyyətini təcrübə edin! Bizimlə lüks və prestijli qızıl dünyasına addım atın.",
+    "contact": "Əlaqə",
+    "footer-email": "Email",
+    "footer-phone": "Telefon",
+    "footer-address": "Ünvan: Azərbaycan, Bakı, Laçın Ticarət Mərkəzi",
+    "rights": "Bütün hüquqlar qorunur.",
+    "sosial-media": "Sosial Media"
+  },
+  "categoryPage": {
+    "title": "Kateqoriyalar",
+    "categories": {
+      "komplekt": "Komplekt",
+      "uzuk": "Üzük",
+      "sirqa": "Sırqa",
+      "klon": "Klon",
+      "boyunbagi": "Boyunbağı",
+      "qolbaq": "Qolbaq"
+    }
+  },
+  "aboutPage": {
+    "title-one": "Bizim haqqımızda",
+    "content-one": "Veliora AZE, Azərbaycanın ən seçilən və etibarlı qızıl ticarətçisi brendidir. Biz, müştərilərimizə yüksək keyfiyyətli, orijinal və etibarlı qızıl məhsullarını təqdim etməyi hədəfləyirik.",
+    "title-two": "Bizim Missiyamız",
+    "content-two": "Məqsədimiz, müştərilərimizin ehtiyaclarına uyğun olaraq ən yaxşı qızıl məhsullarını təqdim edərək, onların istəklərini yüksək keyfiyyətlə təmin etməkdir. Bizim üçün ən vacib olan müştəri məmnuniyyətidir.",
+    "title-three": "Niyə Veliora AZE?",
+    "content-three": {
+      "text-one": "- Yüksək keyfiyyətli qızıl məhsulları",
+      "text-two": "- Orijinal və etibarlı qızıl",
+      "text-three": "- Müştəri məmnuniyyətinə fokuslanmış xidmət",
+      "text-four": "- Ən son qızıl məhsulları və trendləri ilə uyğun məhsullar"
+    }
+  },
+  "contactPage": {
+    "title": "Bizimlə əlaqə",
+    "subtitle": "Bizimlə əlaqə qurun",
+    "description": "Suallarınız və ya təklifləriniz üçün bizə aşağıdakı form vasitəsilə müraciət edə bilərsiniz.",
+    "phone": "Telefon",
+    "address": "Ünvan",
+    "address-description": "Bakı, Azərbaycan, Laçın Ticarət Mərkəzi",
+    "form-title": "Bizə mesaj göndərin",
+    "form-name": "Adınız",
+    "form-name-placeholder": "Adınızı daxil edin",
+    "form-contact-method": "Əlaqə üsulunu seçin",
+    "form-phone-placeholder": "Telefon nömrənizi daxil edin",
+    "form-message": "Mesajınız",
+    "form-message-placeholder": "Mesajınızı daxil edin",
+    "form-send-button": "Göndər",
+    "error-name-message": "Adınız boş ola bilməz!",
+    "error-name-message-two": "Adınız yalnız hərf olmalıdır!",
+    "error-phone-message": "Telefon nömrəsi boş ola bilməz!",
+    "error-phone-message-two": "Zəhmət olmasa, düzgün telefon nömrəsi daxil edin!",
+    "error-email-message": "Email boş ola bilməz!",
+    "error-email-message-two": "Zəhmət olmasa, düzgün email daxil edin!",
+    "error-textera-message": "Mesaj sahəsi boş ola bilməz!",
+    "error-textera-message-two": "Mesajınız maksimum 150 simvol ola bilər!"
+  },
+  "productListPage": {
+    "button": "Sifariş et",
+    "paragraf": "Bu kateqoriyaya aid məhsul tapılmadı."
+  },
+  "productDetailsPage": {
+    "button": "Sifariş et",
+    "error": "Məhsul tapılmadı"
+  }
+}
